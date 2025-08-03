@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+.navbar {
+  background: rgba(15, 15, 30, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #00e5ff !important;
+}
+
+.navbar-nav .nav-link {
+  color: #eee !important;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #00ffe5 !important;
+}
+.hero {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #1c1c3c, #232a45);
+  color: white;
+  text-align: center;
+}
+
+.hero .gradient-text {
+  background: linear-gradient(90deg, #00f0ff, #ff00ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+
+.typing {
+  font-size: 1.2rem;
+  color: #ffd6ff;
+  margin-top: 10px;
+  height: 24px;
+}
+.btn-custom {
+  background: linear-gradient(90deg, #00f0ff, #8a2be2);
+  color: #fff;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background: linear-gradient(90deg, #8a2be2, #ff00cc);
+  box-shadow: 0 0 12px rgba(255, 0, 204, 0.4);
+  transform: scale(1.05);
+}
+.btn-outline-light {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  background-color: transparent;
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #000000;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+  transform: scale(1.05);
+}
+h2 {
+  color: #e0ffff;
+  margin-bottom: 40px;
+}
+.project-card, .soft-skill-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover, .soft-skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.2);
+}
+
+.table {
+  background-color: #232a45;
+  color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.list-group-item {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  border: none;
+}
+input, textarea {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #bbb;
+}
+footer {
+  background-color: #111;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar-nav .nav-link {
+  transition: color 0.3s ease;
+}
+
+.btn, .btn-custom {
+  transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card, .soft-skill-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+input, textarea {
+  transition: background-color 0.3s ease, border 0.3s ease;
+}
+
+.progress-bar {
+  transition: width 1s ease-in-out;
+}
+
+.list-group-item {
+  transition: background-color 0.3s ease;
+}
+#internships .list-group-item,
+#certifications .list-group-item {
+  color: #ffffff !important;
+}
+#education .table {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+}
+
+#education .table thead {
+  background-color: rgba(0, 255, 255, 0.2);
+  color: #fff;
+}
+
+#education .table tbody tr {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+#education .table td, 
+#education .table th {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
